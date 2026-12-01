@@ -126,7 +126,9 @@ Colours, fonts and spacing are in the `:root` block of `static/css/style.css`.
 
 ## Please confirm before going live
 
-- **Product and service categories** on the Trading and Services pages were written from typical trading and contracting scope in Qatar. Edit them to match what Ironleaf actually offers.
+- **Products, services and industries** follow the supplied company profile (PPE and site safety supplies,
+  civil and fit-out works, MEP maintenance; Construction, Oil & gas, Warehousing and Commercial).
+  Hospitality and Healthcare are deliberately left out. Confirm the scope matches the company's registration.
 - **Public email address, office hours, certifications**: none supplied, so none are shown.
 - Replace the LinkedIn and Instagram links in the footer with the real profiles (or remove them).
 - Once the domain is known, add canonical links, an `og:image` (needs an absolute URL) and a sitemap.

@@ -61,7 +61,7 @@
             <p class="field-hint" data-en="Add an email or a phone number so we can reply." data-ar="أضف بريدًا إلكترونيًا أو رقم هاتف لنتمكن من الرد.">Add an email or a phone number so we can reply.</p>
             <div class="field">
               <label for="service" data-en="What do you need? *" data-ar="ما الذي تحتاجه؟ *">What do you need? *</label>
-              <select id="service" name="service" required><option value="Trading" data-en="Trading" data-ar="التجارة"{% if form.service.value == 'Trading' %} selected{% endif %}>Trading</option><option value="Contracting" data-en="Contracting" data-ar="المقاولات"{% if form.service.value == 'Contracting' %} selected{% endif %}>Contracting</option><option value="Something else" data-en="Something else" data-ar="موضوع آخر"{% if form.service.value == 'Something else' %} selected{% endif %}>Something else</option></select>
+              <select id="service" name="service" required><option value="Trading" data-en="Trading" data-ar="التجارة"{% if form.service.value == 'Trading' %} selected{% endif %}>Trading</option><option value="Contracting" data-en="Contracting" data-ar="المقاولات"{% if form.service.value == 'Contracting' %} selected{% endif %}>Contracting</option><option value="Maintenance" data-en="Maintenance &amp; MEP" data-ar="الصيانة والأعمال الكهروميكانيكية"{% if form.service.value == 'Maintenance' %} selected{% endif %}>Maintenance &amp; MEP</option><option value="Something else" data-en="Something else" data-ar="موضوع آخر"{% if form.service.value == 'Something else' %} selected{% endif %}>Something else</option></select>
             </div>
             <div class="field">
               <label for="message" data-en="Your requirement *" data-ar="متطلبك *">Your requirement *</label>

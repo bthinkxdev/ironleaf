@@ -3,7 +3,7 @@ import re
 from django import forms
 from django.core.exceptions import ValidationError
 
-SERVICES = ["Trading", "Contracting", "Something else"]
+SERVICES = ["Trading", "Contracting", "Maintenance", "Something else"]
 PHONE_RE = re.compile(r"^\+?[0-9][0-9 ()\-]{5,28}$")
 LINK_RE = re.compile(r"https?://|www\.|\.(?:com|net|org|ru|xyz|top|info)/", re.IGNORECASE)
 CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
